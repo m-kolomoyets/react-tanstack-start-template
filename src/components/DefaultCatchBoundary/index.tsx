@@ -12,8 +12,6 @@ const DefaultCatchBoundary: React.FC<ErrorComponentProps> = ({ error }) => {
         },
     });
 
-    console.error(error);
-
     return (
         <section className={s.wrap}>
             <ErrorComponent error={error} />
