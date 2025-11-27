@@ -8,7 +8,14 @@ const Home: React.FC = () => {
     return (
         <div>
             <h1>Hello,&nbsp;{user.name}</h1>
-            <Link to="/posts">Go To Posts</Link>
+            <ul>
+                <li>
+                    <Link to="/posts">Go To Posts</Link>
+                </li>
+                <li>
+                    <Link to="/todos">Go To Todos</Link>
+                </li>
+            </ul>
         </div>
     );
 };

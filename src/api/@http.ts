@@ -6,6 +6,12 @@ export const http = ky.create({
     retry: 0,
 });
 
+export const httpJsonServer = ky.create({
+    prefixUrl: 'http://localhost:3001',
+    timeout: false,
+    retry: 0,
+});
+
 export const httpPrivate = http.extend({
     credentials: 'include',
     hooks: {
